@@ -16,7 +16,6 @@ const App = () => {
     localStorage.setItem("exp", JSON.stringify(exp));
   }, [exp]);
 
-  console.log(exp);
 
   const totalIncome = exp.reduce((total, item) => {
     return total + item.income;
