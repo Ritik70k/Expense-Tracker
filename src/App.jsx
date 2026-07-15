@@ -34,6 +34,10 @@ const App = () => {
 
   function handleSubmit(e) {
     e.preventDefault();
+    if(!expname || !expamount || !incname || !date){
+      alert("Please fill all the fields");
+      return;
+    }
 
     const newBalance = Math.max(0, balance + Number(incname) - Number(expamount));
     const newExpense = {
